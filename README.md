@@ -1,5 +1,3 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FDC70C,50:F7861E,100:E8731A&animation=fadeIn&height=120&section=header" width="100%" alt="" />
-
 <a href="https://www.thiranjaya.com/" title="Thiranjaya Sundarapperuma, mobile software engineer">
   <img src="./assets/header.svg" alt="Thiranjaya Sundarapperuma, Mobile Software Engineer in Sri Lanka. Flutter, Next.js, Kubernetes, AI agents and ESP32 IoT." width="100%" />
 </a>
@@ -25,18 +23,15 @@
 
 ## 👋 Hi, I'm Thiranjaya
 
-<a href="https://www.thiranjaya.com/about"><img src="./assets/avatar.png" alt="Thiranjaya Sundarapperuma" width="150" align="right" /></a>
 
 I'm **[Thiranjaya Sundarapperuma](https://www.thiranjaya.com/about)**, a **mobile software engineer** and founder based in **Colombo, Sri Lanka**. I write Flutter apps for iOS and Android, run my own Kubernetes cluster, and wire ESP32 boards into whatever needs them. I build for clients worldwide, directly or through Fiverr and Upwork.
 
 - 🧭 Founder of **[JourneyBench](https://www.journeybench.com/)**, the back office for tour guides and small travel agencies
 - 🎧 Founder of **[AirWave](https://www.thiranjaya.com/projects/airwave)**, real-time audio for 2M+ users on Kubernetes and GitOps
-- 🏢 Founder of **[PowerX Global](https://www.powerxglobal.net/)**, a remote AI and software development company
 - 📱 Creator of **[XPOS](https://www.thiranjaya.com/projects/xpos-portable)** and **[WallGet](https://www.thiranjaya.com/projects/wallget)** on Google Play
 - 🎓 BSc (Hons) Computing, Coventry University · HND in Software Engineering, NIBM
 - ⚡ **Available for work in 2026.** [Tell me about your project →](https://www.thiranjaya.com/contact)
 
-<br clear="right" />
 
 <div align="center">
 
@@ -151,7 +146,7 @@ Verified badges on **[Credly](https://www.credly.com/users/thiranjaya-sundarappe
 <details>
 <summary><b>Who is Thiranjaya Sundarapperuma?</b></summary>
 <br />
-I'm a mobile software engineer and founder from Colombo, Sri Lanka. I build Flutter mobile apps, Next.js SaaS products, AI agents and n8n automations, Kubernetes platforms and ESP32 IoT devices for clients worldwide. I founded JourneyBench, AirWave and PowerX Global. More at <a href="https://www.thiranjaya.com/about">thiranjaya.com/about</a>.
+I'm a mobile software engineer and founder from Colombo, Sri Lanka. I build Flutter mobile apps, Next.js SaaS products, AI agents and n8n automations, Kubernetes platforms and ESP32 IoT devices for clients worldwide. I founded JourneyBench and AirWave. More at <a href="https://www.thiranjaya.com/about">thiranjaya.com/about</a>.
 </details>
 
 <details>
@@ -176,7 +171,7 @@ The source code in your repository, deployment set up on your accounts, and shor
 
 <br /><br />
 
-<img src="https://komarev.com/ghpvc/?username=smdthiranjaya&style=flat-square&color=E8731A&label=profile+views" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=smdthiranjaya&style=for-the-badge&color=E8731A&labelColor=17130F&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
