@@ -1,5 +1,7 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FDC70C,50:F7861E,100:E8731A&animation=fadeIn&height=120&section=header" width="100%" alt="" />
+
 <a href="https://www.thiranjaya.com/" title="Thiranjaya Sundarapperuma, mobile software engineer">
-  <img src="./assets/header.svg" alt="Thiranjaya Sundarapperuma, Mobile Software Engineer in Sri Lanka. Flutter, Next.js, Kubernetes, AI agents and ESP32 IoT. Founder of JourneyBench and AirWave." width="100%" />
+  <img src="./assets/header.svg" alt="Thiranjaya Sundarapperuma, Mobile Software Engineer in Sri Lanka. Flutter, Next.js, Kubernetes, AI agents and ESP32 IoT." width="100%" />
 </a>
 
 <div align="center">
@@ -23,7 +25,7 @@
 
 ## 👋 Hi, I'm Thiranjaya
 
-<a href="https://www.thiranjaya.com/about"><img src="https://www.thiranjaya.com/dp.jpg" alt="Thiranjaya Sundarapperuma" width="150" align="right" /></a>
+<a href="https://www.thiranjaya.com/about"><img src="./assets/avatar.png" alt="Thiranjaya Sundarapperuma" width="150" align="right" /></a>
 
 I'm **[Thiranjaya Sundarapperuma](https://www.thiranjaya.com/about)**, a **mobile software engineer** and founder based in **Colombo, Sri Lanka**. I write Flutter apps for iOS and Android, run my own Kubernetes cluster, and wire ESP32 boards into whatever needs them. I build for clients worldwide, directly or through Fiverr and Upwork.
 
@@ -69,10 +71,10 @@ I'm **[Thiranjaya Sundarapperuma](https://www.thiranjaya.com/about)**, a **mobil
       <a href="https://www.thiranjaya.com/projects/xpos-portable">Case study</a> · <a href="https://play.google.com/store/apps/dev?id=6905500059958547468">Google Play ↗</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://www.thiranjaya.com/projects/automynd">🩺 AutoMynd</a></h3>
-      <p>A HIPAA-compliant ambient AI co-pilot for home health clinicians. It transcribes the visit live and turns it into OASIS-E1 and follow-up notes, on Android and iOS.</p>
-      <p><sub><code>Flutter</code> <code>GetX</code> <code>REST</code> <code>HIPAA</code></sub></p>
-      <a href="https://www.thiranjaya.com/projects/automynd">Case study</a>
+      <h3><a href="https://www.thiranjaya.com/projects/wallget">🖼️ WallGet</a></h3>
+      <p>A free Android wallpaper app with 20+ categories of AI art. Browse, search, add a vignette filter and set a wallpaper on home or lock screen in one tap.</p>
+      <p><sub><code>Flutter</code> <code>Google Play</code> <code>AI art</code></sub></p>
+      <a href="https://www.thiranjaya.com/projects/wallget">Case study</a> · <a href="https://play.google.com/store/apps/dev?id=6905500059958547468">Google Play ↗</a>
     </td>
   </tr>
 </table>
@@ -91,7 +93,6 @@ I'm **[Thiranjaya Sundarapperuma](https://www.thiranjaya.com/about)**, a **mobil
 | [Ground Hydration System](https://www.thiranjaya.com/projects/automated-ground-hydration) | Soil moisture and earth resistance monitoring with automatic watering | ESP32 · IoT |
 | [AgriCuke](https://www.thiranjaya.com/projects/agricuke) | Cucumber leaf disease detection that works offline in the field | Flutter · TFLite |
 | [FlyMoon](https://www.thiranjaya.com/projects/flymoon) | Live flight status plus airline ratings across 15 steps of the trip | Mobile |
-| [WallGet](https://www.thiranjaya.com/projects/wallget) | Android wallpaper app with 20+ categories of AI art | Flutter |
 | [Vogue Vista](https://www.thiranjaya.com/projects/vogue-vista) | Native iOS fashion store with its own REST API ([source](https://github.com/smdthiranjaya/Vogue-Vista)) | Swift · Node.js · PostgreSQL |
 
 **[See all projects on thiranjaya.com →](https://www.thiranjaya.com/projects)**
@@ -178,3 +179,5 @@ The source code in your repository, deployment set up on your accounts, and shor
 <img src="https://komarev.com/ghpvc/?username=smdthiranjaya&style=flat-square&color=E8731A&label=profile+views" alt="Profile views" />
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FDC70C,50:F7861E,100:E8731A&animation=fadeIn&height=120&section=footer" width="100%" alt="" />

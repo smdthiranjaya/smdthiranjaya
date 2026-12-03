@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
   <title id="t">Thiranjaya Sundarapperuma, Mobile Software Engineer</title>
-  <desc id="d">Flutter, Next.js, Kubernetes, AI automation and ESP32 IoT. Founder of JourneyBench and AirWave. thiranjaya.com</desc>
+  <desc id="d">Mobile Software Engineer in Colombo, Sri Lanka. Flutter, Next.js, Kubernetes, AI agents and ESP32 IoT. thiranjaya.com</desc>
   <defs>
     <radialGradient id="sun" cx="50%" cy="50%" r="50%">
       <stop offset="0" stop-color="#fdc70c"/>
@@ -56,7 +56,7 @@
     <text class="display" x="62" y="226" font-size="66" font-weight="800" fill="#17130f" letter-spacing="-1.5">Sundarapperuma<tspan fill="#e8731a">.</tspan></text>
   </g>
   <g class="rise2">
-    <text class="display" x="64" y="272" font-size="22" fill="#3a332c">Mobile Software Engineer · Founder of <tspan font-weight="700" fill="#17130f">JourneyBench</tspan> &amp; <tspan font-weight="700" fill="#17130f">AirWave</tspan></text>
+    <text class="display" x="64" y="272" font-size="24" fill="#3a332c">Mobile Software Engineer · <tspan font-weight="700" fill="#17130f">Apps, Cloud &amp; IoT</tspan></text>
     <text class="mono" x="64" y="314" font-size="15" fill="#6b6157">Flutter · Next.js · Kubernetes · AI agents · ESP32 IoT   <tspan fill="#e8731a">thiranjaya.com ↗</tspan></text>
   </g>
 </svg>
