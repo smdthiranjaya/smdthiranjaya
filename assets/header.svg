@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
+  <title id="t">Thiranjaya Sundarapperuma, Mobile Software Engineer</title>
+  <desc id="d">Flutter, Next.js, Kubernetes, AI automation and ESP32 IoT. Founder of JourneyBench and AirWave. thiranjaya.com</desc>
+  <defs>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fdc70c"/>
+      <stop offset="0.55" stop-color="#f7861e"/>
+      <stop offset="1" stop-color="#e8731a"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fdc70c" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fde3c0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#cfc6ba"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="360" rx="28"/></clipPath>
+    <style>
+      .display { font-family: 'Bricolage Grotesque', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Consolas, Menlo, monospace; }
+      .pulse { animation: pulse 5s ease-in-out infinite; transform-origin: 985px 150px; }
+      .rise { animation: rise 1.1s ease-out both; }
+      .rise2 { animation: rise 1.1s 0.25s ease-out both; }
+      .rise3 { animation: rise 1.1s 0.5s ease-out both; }
+      .caret { animation: blink 1s steps(1) infinite; }
+      @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 0.9; } 50% { transform: scale(1.08); opacity: 1; } }
+      @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes blink { 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="360" fill="#f5f0e8"/>
+    <rect x="640" width="560" height="360" fill="url(#dots)" opacity="0.7"/>
+
+    <!-- amber sun -->
+    <circle class="pulse" cx="985" cy="150" r="200" fill="url(#glow)"/>
+    <circle cx="985" cy="150" r="92" fill="url(#sun)"/>
+
+    <!-- espresso terminal card -->
+    <g class="rise3">
+      <rect x="770" y="196" width="380" height="128" rx="18" fill="#17130f"/>
+      <circle cx="796" cy="220" r="5" fill="#f7861e"/>
+      <circle cx="814" cy="220" r="5" fill="#fdc70c"/>
+      <circle cx="832" cy="220" r="5" fill="#2ba84a"/>
+      <text class="mono" x="794" y="256" font-size="15" fill="#a39888">~/thiranjaya <tspan fill="#fdc70c">$</tspan> <tspan fill="#f5f0e8">ship --everywhere</tspan></text>
+      <text class="mono" x="794" y="282" font-size="15" fill="#2ba84a">✓ <tspan fill="#cfc6ba">ios · android · web · k8s · esp32</tspan></text>
+      <text class="mono" x="794" y="308" font-size="15" fill="#f7861e">→ <tspan fill="#cfc6ba">20+ products shipped</tspan><tspan class="caret" fill="#f5f0e8"> ▌</tspan></text>
+    </g>
+  </g>
+
+  <!-- copy -->
+  <g class="rise">
+    <text class="mono" x="64" y="84" font-size="15" letter-spacing="3" fill="#b4570f">● AVAILABLE FOR WORK · COLOMBO, SRI LANKA</text>
+    <text class="display" x="62" y="158" font-size="66" font-weight="800" fill="#17130f" letter-spacing="-1.5">Thiranjaya</text>
+    <text class="display" x="62" y="226" font-size="66" font-weight="800" fill="#17130f" letter-spacing="-1.5">Sundarapperuma<tspan fill="#e8731a">.</tspan></text>
+  </g>
+  <g class="rise2">
+    <text class="display" x="64" y="272" font-size="22" fill="#3a332c">Mobile Software Engineer · Founder of <tspan font-weight="700" fill="#17130f">JourneyBench</tspan> &amp; <tspan font-weight="700" fill="#17130f">AirWave</tspan></text>
+    <text class="mono" x="64" y="314" font-size="15" fill="#6b6157">Flutter · Next.js · Kubernetes · AI agents · ESP32 IoT   <tspan fill="#e8731a">thiranjaya.com ↗</tspan></text>
+  </g>
+</svg>

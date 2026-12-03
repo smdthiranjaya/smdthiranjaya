@@ -1,147 +1,180 @@
-<div align="center">
-  
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=300&section=header&text=Hi%20there!%20I'm%20Thiranjaya%20👋&fontSize=60&animation=fadeIn&fontAlignY=38&desc=Crafting%20Digital%20Experiences%20with%20Passion&descAlignY=55&descAlign=50)
+<a href="https://www.thiranjaya.com/" title="Thiranjaya Sundarapperuma, mobile software engineer">
+  <img src="./assets/header.svg" alt="Thiranjaya Sundarapperuma, Mobile Software Engineer in Sri Lanka. Flutter, Next.js, Kubernetes, AI agents and ESP32 IoT. Founder of JourneyBench and AirWave." width="100%" />
+</a>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=4000&pause=1000&color=3DAEF7&center=true&vCenter=true&width=600&lines=Mobile+Developer+%26+System+Support+Engineer;Cross-Platform+App+Development+Enthusiast;Discord+Bot+Developer+%7C+IOT+Explorer;Game+Developer+%26+Streaming+Enthusiast)](https://git.io/typing-svg)
+<div align="center">
+
+<a href="https://www.thiranjaya.com/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=E8731A&center=true&vCenter=true&width=640&lines=Flutter+apps+for+iOS+%26+Android;Next.js+SaaS+on+Supabase;Kubernetes+%26+GitOps+in+production;n8n+automations+%26+LLM+agents;ESP32+%26+Arduino+IoT+prototypes" alt="Flutter apps, Next.js SaaS, Kubernetes, n8n AI automation and ESP32 IoT" />
+</a>
+
+<br />
+
+<a href="https://www.thiranjaya.com/"><img src="https://img.shields.io/badge/thiranjaya.com-E8731A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website: thiranjaya.com" /></a>
+<a href="https://www.linkedin.com/in/smdthiranjaya"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/smd_thiranjaya"><img src="https://img.shields.io/badge/X-17130F?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" /></a>
+<a href="https://medium.com/@thiranjaya-sundarapperuma"><img src="https://img.shields.io/badge/Medium-17130F?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+<a href="https://www.behance.net/smdthiranjaya"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" /></a>
+<a href="https://www.credly.com/users/thiranjaya-sundarapperuma"><img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" /></a>
+<a href="https://play.google.com/store/apps/dev?id=6905500059958547468"><img src="https://img.shields.io/badge/Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play developer page" /></a>
+<a href="mailto:contact@thiranjaya.com"><img src="https://img.shields.io/badge/Email-FDC70C?style=for-the-badge&logo=maildotru&logoColor=17130F" alt="Email" /></a>
 
 </div>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=smdthiranjaya&style=for-the-badge&color=0891b2" alt="Profile Views"/>
-  <a href="https://www.smdthiranjaya.com">
-    <img src="https://img.shields.io/badge/Website-FF5722?style=for-the-badge&logo=safari&logoColor=white"/>
-  </a>
-  <a href="https://www.behance.net/yourusername">
-    <img src="https://img.shields.io/badge/Behance-1769ff?style=for-the-badge&logo=behance&logoColor=white"/>
-  </a>
-</div>
+## 👋 Hi, I'm Thiranjaya
 
+<a href="https://www.thiranjaya.com/about"><img src="https://www.thiranjaya.com/dp.jpg" alt="Thiranjaya Sundarapperuma" width="150" align="right" /></a>
 
-<!-- About Me Section -->
-## 🚀 About Me
-> Passionate undergraduate developer crafting seamless mobile experiences and exploring the endless possibilities of technology. When I'm not immersed in code, you'll find me streaming games and pushing the boundaries of what's possible in software development.
+I'm **[Thiranjaya Sundarapperuma](https://www.thiranjaya.com/about)**, a **mobile software engineer** and founder based in **Colombo, Sri Lanka**. I write Flutter apps for iOS and Android, run my own Kubernetes cluster, and wire ESP32 boards into whatever needs them. I build for clients worldwide, directly or through Fiverr and Upwork.
 
-<!-- Skills Section -->
-## 💫 What I Do Best
+- 🧭 Founder of **[JourneyBench](https://www.journeybench.com/)**, the back office for tour guides and small travel agencies
+- 🎧 Founder of **[AirWave](https://www.thiranjaya.com/projects/airwave)**, real-time audio for 2M+ users on Kubernetes and GitOps
+- 🏢 Founder of **[PowerX Global](https://www.powerxglobal.net/)**, a remote AI and software development company
+- 📱 Creator of **[XPOS](https://www.thiranjaya.com/projects/xpos-portable)** and **[WallGet](https://www.thiranjaya.com/projects/wallget)** on Google Play
+- 🎓 BSc (Hons) Computing, Coventry University · HND in Software Engineering, NIBM
+- ⚡ **Available for work in 2026.** [Tell me about your project →](https://www.thiranjaya.com/contact)
+
+<br clear="right" />
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,react,nodejs,python,firebase,figma,ps,ai,androidstudio,vscode,docker,git&theme=dark" alt="Skills" />
+
+| 🚢 **20+** | 👥 **2M+** | 🏘️ **15,000+** | ⭐ **99%** |
+| :---: | :---: | :---: | :---: |
+| products shipped | users reached on AirWave | active communities | client satisfaction |
+
 </div>
 
+## 🚀 Flagship work
 
-
-<div align="center">
-  <table>
-    <tr>
-      <td valign="center" width="50%">
-      
-### Frontend Focus
-```javascript
-const frontendSkills = {
-  mobile: ['Flutter', 'Android Native'],
-  web: ['HTML5', 'CSS3', 'JavaScript'],
-  ui: ['Figma', 'Adobe XD', 'Canva'],
-  frameworks: ['Bootstrap', 'WordPress']
-}
-```
-      
-</td>
-      <td valign="center" width="50%">
-      
-### Backend Magic
-```javascript
-const backendSkills = {
-  languages: ['Python', 'TypeScript', 'C#'],
-  databases: ['SQLite', 'Firebase'],
-  servers: ['Node.js', 'Nginx'],
-  cloud: ['GCP', 'DigitalOcean', 'Heroku']
-}
-```
-      
-</td>
-    </tr>
-  </table>
-</div>
-
-<!-- Tech Stack -->
-## 🛠️ Tech Arsenal
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://www.thiranjaya.com/projects/journeybench">🧭 JourneyBench</a></h3>
+      <p>An all-in-one back office for tour agencies. An inquiry becomes a day-by-day tour, a branded PDF quote, vouchers and invoices without retyping a single number. Multi-tenant with Postgres Row Level Security.</p>
+      <p><sub><code>SaaS</code> <code>Next.js</code> <code>Supabase</code> <code>React-PDF</code> <code>LemonSqueezy</code></sub></p>
+      <a href="https://www.thiranjaya.com/projects/journeybench">Case study</a> · <a href="https://www.journeybench.com/">journeybench.com ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://www.thiranjaya.com/projects/airwave">🎧 AirWave</a></h3>
+      <p>A family of Discord music bots with a live web dashboard, reaching 2M+ users across 15,000+ communities. Runs on a self-managed Kubernetes cluster across OVHcloud and Hetzner with GitOps deploys.</p>
+      <p><sub><code>TypeScript</code> <code>Kubernetes</code> <code>Argo CD</code> <code>RabbitMQ</code> <code>Tailscale</code></sub></p>
+      <a href="https://www.thiranjaya.com/projects/airwave">Case study</a> · <a href="https://www.thiranjaya.com/blog/running-airwave-on-kubernetes">What K8s taught me</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://www.thiranjaya.com/projects/xpos-portable">🧾 XPOS</a></h3>
+      <p>An offline-first point of sale for small shops on Android, Windows and web: sales, stock, receipts, staff shifts, payroll and reports, synced across devices.</p>
+      <p><sub><code>Flutter</code> <code>SQLite</code> <code>Cloud sync</code> <code>Bluetooth printing</code></sub></p>
+      <a href="https://www.thiranjaya.com/projects/xpos-portable">Case study</a> · <a href="https://play.google.com/store/apps/dev?id=6905500059958547468">Google Play ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://www.thiranjaya.com/projects/automynd">🩺 AutoMynd</a></h3>
+      <p>A HIPAA-compliant ambient AI co-pilot for home health clinicians. It transcribes the visit live and turns it into OASIS-E1 and follow-up notes, on Android and iOS.</p>
+      <p><sub><code>Flutter</code> <code>GetX</code> <code>REST</code> <code>HIPAA</code></sub></p>
+      <a href="https://www.thiranjaya.com/projects/automynd">Case study</a>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary>☁️ Cloud & Infrastructure</summary>
-<br>
-  
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
-![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white)
-![Linode](https://img.shields.io/badge/linode-00A95C?style=for-the-badge&logo=linode&logoColor=white)
+<summary><b>More builds: AI, IoT, mobile and web</b></summary>
+<br />
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [ExitMatrix](https://www.thiranjaya.com/projects/exitmatrix) | Fire evacuation system: an AI model plans escape routes and a mobile app guides people out | RL · Unity · Flutter |
+| [Eye Disease Detection](https://www.thiranjaya.com/projects/eye-disease-detection) | Retinal screening for cataract, glaucoma and diabetic retinopathy with heatmaps and PDF reports | Computer vision · ML |
+| [Vital Chair](https://www.thiranjaya.com/projects/vital-chair) | Smart wheelchair with live vitals, fall alerts and joystick, glove or voice control | ESP32 · Flutter |
+| [Aradhanawa](https://www.thiranjaya.com/projects/aradhanawa) | Digital wedding invitations with WhatsApp links, RSVPs, seating and QR check-in | Next.js · SaaS |
+| [Gestro](https://www.thiranjaya.com/projects/gestro) | Touch-free smart home controlled by hand gestures | ESP32 · Computer vision |
+| [Ground Hydration System](https://www.thiranjaya.com/projects/automated-ground-hydration) | Soil moisture and earth resistance monitoring with automatic watering | ESP32 · IoT |
+| [AgriCuke](https://www.thiranjaya.com/projects/agricuke) | Cucumber leaf disease detection that works offline in the field | Flutter · TFLite |
+| [FlyMoon](https://www.thiranjaya.com/projects/flymoon) | Live flight status plus airline ratings across 15 steps of the trip | Mobile |
+| [WallGet](https://www.thiranjaya.com/projects/wallget) | Android wallpaper app with 20+ categories of AI art | Flutter |
+| [Vogue Vista](https://www.thiranjaya.com/projects/vogue-vista) | Native iOS fashion store with its own REST API ([source](https://github.com/smdthiranjaya/Vogue-Vista)) | Swift · Node.js · PostgreSQL |
+
+**[See all projects on thiranjaya.com →](https://www.thiranjaya.com/projects)**
+
+</details>
+
+## 🛠️ What I build
+
+| Service | Typical stack | |
+| --- | --- | --- |
+| 📱 **Cross-platform Flutter mobile apps**, from Figma to store release | Flutter · Dart · Swift · SQLite | [Details →](https://www.thiranjaya.com/services) |
+| 🌐 **Full-stack SaaS & Next.js platforms** with auth, roles and billing | Next.js · TypeScript · Supabase · Postgres | [Details →](https://www.thiranjaya.com/services) |
+| 🤖 **AI workflow automation & LLM agents** | n8n · Claude API · MCP · Webhooks | [Details →](https://www.thiranjaya.com/services) |
+| ☸️ **DevOps, Kubernetes & GitOps** your team can run | Kubernetes · Argo CD · GitLab CI · Tailscale | [Details →](https://www.thiranjaya.com/services) |
+| 🔌 **R&D prototypes: AI/ML, IoT & custom systems** | ESP32 · Arduino · TensorFlow Lite · Flutter | [Details →](https://www.thiranjaya.com/services) |
+
+## 🧰 Tech stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,swift,nextjs,react,ts,nodejs,nestjs,supabase,postgres&perline=11" alt="Flutter, Dart, Swift, Next.js, React, TypeScript, Node.js, NestJS, Supabase, PostgreSQL" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=kubernetes,docker,gitlab,cloudflare,nginx,rabbitmq,linux,arduino,python,tensorflow,figma&perline=11" alt="Kubernetes, Docker, GitLab, Cloudflare, Nginx, RabbitMQ, Linux, Arduino, Python, TensorFlow, Figma" />
+</div>
+
+## ✍️ Latest from my blog
+
+<!-- BLOG-POST-LIST:START -->
+- [How I Cut Automation Costs by 60% Using n8n Instead of Zapier](https://www.thiranjaya.com/blog/automation-costs-n8n-vs-zapier)
+- [React Native vs Flutter for South Asian Startups: Real Cost Breakdown](https://www.thiranjaya.com/blog/react-native-vs-flutter-south-asia-cost)
+- [Building a Next.js SaaS Without Burning Out: Real Costs and Timelines](https://www.thiranjaya.com/blog/nextjs-saas-costs-timelines-real-numbers)
+- [What running my own Kubernetes cluster taught me](https://www.thiranjaya.com/blog/running-airwave-on-kubernetes)
+- [Showing the forecast for the hour you arrive, not the hour you leave](https://www.thiranjaya.com/blog/forecast-at-arrival-time)
+<!-- BLOG-POST-LIST:END -->
+
+➡️ **[Read every post on thiranjaya.com/blog](https://www.thiranjaya.com/blog)**
+
+## 📊 GitHub activity
+
+<div align="center">
+  <img height="165" src="https://streak-stats.demolab.com?user=smdthiranjaya&hide_border=true&background=FBF8F3&ring=E8731A&fire=F7861E&currStreakLabel=E8731A&sideLabels=3A332C&currStreakNum=17130F&sideNums=17130F&dates=6B6157" alt="Thiranjaya's GitHub contribution streak" />
+  <br /><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/smdthiranjaya/smdthiranjaya/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/smdthiranjaya/smdthiranjaya/output/snake-light.svg" alt="Contribution graph being eaten by a snake" width="100%" />
+  </picture>
+</div>
+
+## 🏅 Certifications
+
+`Anthropic` Claude Platform 101 · Introduction to Model Context Protocol &nbsp;·&nbsp; `Google Play Academy` Store Listing &nbsp;·&nbsp; `HackerRank` Software Engineer &nbsp;·&nbsp; `Postman` API Beginner &nbsp;·&nbsp; `Microsoft` Azure AI, Azure Fundamentals, Azure OpenAI &nbsp;·&nbsp; `AWS` Builders Online Series
+
+Verified badges on **[Credly](https://www.credly.com/users/thiranjaya-sundarapperuma)** · full list on **[thiranjaya.com/about](https://www.thiranjaya.com/about)**
+
+## 💬 Quick answers
+
+<details>
+<summary><b>Who is Thiranjaya Sundarapperuma?</b></summary>
+<br />
+I'm a mobile software engineer and founder from Colombo, Sri Lanka. I build Flutter mobile apps, Next.js SaaS products, AI agents and n8n automations, Kubernetes platforms and ESP32 IoT devices for clients worldwide. I founded JourneyBench, AirWave and PowerX Global. More at <a href="https://www.thiranjaya.com/about">thiranjaya.com/about</a>.
 </details>
 
 <details>
-<summary>💻 Development Tools</summary>
-<br>
-  
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+<summary><b>Can I hire you for a project?</b></summary>
+<br />
+Yes. Each package on <a href="https://www.thiranjaya.com/services">thiranjaya.com/services</a> shows a starting price, and you can book a slot online or send a brief first. You can also hire me through Fiverr or Upwork. I reply within a day, and WhatsApp is fastest.
 </details>
 
 <details>
-<summary>🎨 Design & Creativity</summary>
-<br>
-  
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)
+<summary><b>What do I get at the end of a project?</b></summary>
+<br />
+The source code in your repository, deployment set up on your accounts, and short notes so your team can run and change it without me.
 </details>
 
-<!-- GitHub Stats -->
-## 📊 GitHub Stats
+## 🤝 Let's build something
 
 <div align="center">
-  <table>
-    <tr>
-      <td width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=smdthiranjaya&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-      </td>
-      <td width="50%">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=smdthiranjaya&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2">
-        <img src="https://github-readme-activity-graph.vercel.app/graph?username=smdthiranjaya&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
-      </td>
-    </tr>
-  </table>
-</div>
 
-<!-- Current Focus -->
-## 🎯 Current Focus
-```python
-class CurrentGoals:
-    def __init__(self):
-        self.learning = ["Flutter Advanced Patterns", "Cloud Architecture"]
-        self.working_on = ["Mobile Apps", "Discord Bots", "IoT Projects"]
-        self.interested_in = ["AI/ML", "Game Development", "System Design"]
-```
+<a href="https://www.thiranjaya.com/services"><img src="https://img.shields.io/badge/See_services_%26_pricing-E8731A?style=for-the-badge" alt="See services and pricing" /></a>
+<a href="https://www.thiranjaya.com/contact"><img src="https://img.shields.io/badge/Start_a_project-17130F?style=for-the-badge" alt="Start a project" /></a>
+<a href="mailto:contact@thiranjaya.com"><img src="https://img.shields.io/badge/contact@thiranjaya.com-FDC70C?style=for-the-badge&logoColor=17130F" alt="contact@thiranjaya.com" /></a>
 
-<!-- Connect Section -->
-## 🤝 Let's Connect!
-<div align="center">
-  
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.smdthiranjaya.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourusername)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/yourusername)
+<br /><br />
 
-</div>
-
-<!-- Footer -->
-<div align="center">
-  
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer)
+<img src="https://komarev.com/ghpvc/?username=smdthiranjaya&style=flat-square&color=E8731A&label=profile+views" alt="Profile views" />
 
 </div>

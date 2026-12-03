@@ -1,16 +1,21 @@
-name: Latest blog post workflow
+name: Latest blog posts
 on:
   schedule:
-    # Runs every hour
-    - cron: '0 * * * *'
+    # Daily at 06:00 UTC (11:30 Sri Lanka time)
+    - cron: '0 6 * * *'
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   update-readme-with-blog:
-    name: Update this repo's README with latest blog posts
+    name: Update README with the latest posts from thiranjaya.com
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
-      - uses: gautamkrishnar/blog-post-workflow@master
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: "https://elamalk.blogspot.com/search/label/Softwares"
+          feed_list: 'https://www.thiranjaya.com/feed.xml'
+          max_post_count: 5
+          commit_message: 'docs: refresh latest blog posts'
