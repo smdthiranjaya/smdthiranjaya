@@ -24,7 +24,7 @@
 ## 👋 Hi, I'm Thiranjaya
 
 
-I'm **[Thiranjaya Sundarapperuma](https://www.thiranjaya.com/about)**, a **mobile software engineer** and founder based in **Colombo, Sri Lanka**. I write Flutter apps for iOS and Android, run my own Kubernetes cluster, and wire ESP32 boards into whatever needs them. I build for clients worldwide, directly or through Fiverr and Upwork.
+I'm **[Thiranjaya Sundarapperuma](https://www.thiranjaya.com/about)**, a **mobile software engineer** and founder based in **Sri Lanka**. I write Flutter apps for iOS and Android, run my own Kubernetes cluster, and wire ESP32 boards into whatever needs them. I build for clients worldwide, directly or through Fiverr and Upwork.
 
 - 🧭 Founder of **[JourneyBench](https://www.journeybench.com/)**, the back office for tour guides and small travel agencies
 - 🎧 Founder of **[AirWave](https://www.thiranjaya.com/projects/airwave)**, real-time audio for 2M+ users on Kubernetes and GitOps
@@ -146,7 +146,7 @@ Verified badges on **[Credly](https://www.credly.com/users/thiranjaya-sundarappe
 <details>
 <summary><b>Who is Thiranjaya Sundarapperuma?</b></summary>
 <br />
-I'm a mobile software engineer and founder from Colombo, Sri Lanka. I build Flutter mobile apps, Next.js SaaS products, AI agents and n8n automations, Kubernetes platforms and ESP32 IoT devices for clients worldwide. I founded JourneyBench and AirWave. More at <a href="https://www.thiranjaya.com/about">thiranjaya.com/about</a>.
+I'm a mobile software engineer and founder from Sri Lanka. I build Flutter mobile apps, Next.js SaaS products, AI agents and n8n automations, Kubernetes platforms and ESP32 IoT devices for clients worldwide. I founded JourneyBench and AirWave. More at <a href="https://www.thiranjaya.com/about">thiranjaya.com/about</a>.
 </details>
 
 <details>

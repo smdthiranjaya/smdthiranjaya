@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
   <title id="t">Thiranjaya Sundarapperuma, Mobile Software Engineer</title>
-  <desc id="d">Mobile Software Engineer in Colombo, Sri Lanka. Flutter, Next.js, Kubernetes, AI agents and ESP32 IoT. thiranjaya.com</desc>
+  <desc id="d">Mobile Software Engineer in Sri Lanka. Flutter, Next.js, Kubernetes, AI agents and ESP32 IoT. thiranjaya.com</desc>
   <defs>
     <radialGradient id="sun" cx="50%" cy="50%" r="50%">
       <stop offset="0" stop-color="#fdc70c"/>
@@ -53,7 +53,7 @@
 
   <!-- copy -->
   <g class="rise">
-    <text class="mono" x="64" y="84" font-size="15" letter-spacing="3" fill="#b4570f">● AVAILABLE FOR WORK · COLOMBO, SRI LANKA</text>
+    <text class="mono" x="64" y="84" font-size="15" letter-spacing="3" fill="#b4570f">● AVAILABLE FOR WORK · SRI LANKA</text>
     <text class="display" x="62" y="158" font-size="66" font-weight="800" fill="#17130f" letter-spacing="-1.5">Thiranjaya</text>
     <text class="display" x="62" y="226" font-size="66" font-weight="800" fill="#17130f" letter-spacing="-1.5">Sundarapperuma<tspan fill="#e8731a">.</tspan></text>
   </g>
