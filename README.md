@@ -115,11 +115,11 @@ I'm **[Thiranjaya Sundarapperuma](https://www.thiranjaya.com/about)**, a **mobil
 ## ✍️ Latest from my blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Building a Next.js SaaS with PostgreSQL: What I Learned Charging $5K per Project](https://www.thiranjaya.com/blog/nextjs-saas-postgresql-real-numbers)
 - [My Solo Dev Mac Setup for Shipping Fast in 2026](https://www.thiranjaya.com/blog/solo-dev-mac-setup-shipping-fast)
 - [Design Systems for Solo Developers: Build Once, Use Everywhere](https://www.thiranjaya.com/blog/design-systems-solo-developers)
 - [React Native vs Flutter for South Asian Startups: Real Cost Breakdown](https://www.thiranjaya.com/blog/react-native-vs-flutter-south-asia-cost)
 - [My Solo Dev Workflow: Tools and Git Setup That Actually Scale](https://www.thiranjaya.com/blog/solo-dev-workflow-tools-git-setup)
-- [When to hire a designer vs. build it yourself as a solo dev](https://www.thiranjaya.com/blog/hire-designer-vs-build-yourself-solo-dev)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ **[Read every post on thiranjaya.com/blog](https://www.thiranjaya.com/blog)**
